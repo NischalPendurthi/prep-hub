@@ -14,7 +14,7 @@ python3 videos/tools/build.py
 rm -rf _site
 mkdir -p _site/mcq _site/atlas _site/videos
 cp index.html _site/
-cp -r shared ladder counter applications _site/
+cp -r shared ladder counter applications concepts _site/
 cp -r guide/dist _site/guide
 mkdir -p _site/plan
 cp plan/index.html plan/app.js plan/style.css _site/plan/

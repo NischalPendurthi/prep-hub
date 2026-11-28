@@ -8,6 +8,7 @@ One site for placement and interview prep, published at **https://nischalpendurt
 | `/guide/` | C++ guide (`/guide/cpp/`) and OS & Networks guide (`/guide/os/`) | `guide/` (built from `guide/content/`) |
 | `/langs/` | Language internals: Python, Java, Go, Rust | `langs/` (built from `langs/content/`) |
 | `/topics/` | Role-based roadmaps and topic guides: embedded, compilers, ML, system design, aptitude | `topics/` (built from `topics/content/`) |
+| `/concepts/` | Generalized Concepts: 16 moves (indirection, caching, logging…) each shown across areas with its cost and the fix that followed; matrix, design breakdowns and a recognition drill | `concepts/data.js` |
 | `/mcq/` | Placement MCQ Prep (2,363 questions) | `mcq/` |
 | `/videos/` | Video Picks: one best lecture per subtopic, plus deeper and quicker alternatives | `videos/` (built from `videos/content/`) |
 | `/atlas/` | CP Atlas: pattern map, templates, problem log, revision queue | `atlas/` (built from `atlas/content/`) |

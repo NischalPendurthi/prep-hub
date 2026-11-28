@@ -68,6 +68,7 @@ a { color: inherit; }
 .t-applications { --tint: #5f3dc4; }
 .t-plan { --tint: #087f5b; }
 .t-projects { --tint: #a8327a; }
+.t-concepts { --tint: #0b7285; }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .t-guide { --tint: #a99bff; }
   :root:not([data-theme="light"]) .t-langs { --tint: #f08a5d; }
@@ -79,6 +80,7 @@ a { color: inherit; }
   :root:not([data-theme="light"]) .t-videos { --tint: #fb8a4c; }
   :root:not([data-theme="light"]) .t-applications { --tint: #b197fc; }
   :root:not([data-theme="light"]) .t-plan { --tint: #51cf9a; }
+  :root:not([data-theme="light"]) .t-concepts { --tint: #3bc9db; }
 }
 :root[data-theme="dark"] .t-guide { --tint: #a99bff; }
 :root[data-theme="dark"] .t-langs { --tint: #f08a5d; }
@@ -90,6 +92,7 @@ a { color: inherit; }
 :root[data-theme="dark"] .t-videos { --tint: #fb8a4c; }
 :root[data-theme="dark"] .t-applications { --tint: #b197fc; }
 :root[data-theme="dark"] .t-plan { --tint: #51cf9a; }
+:root[data-theme="dark"] .t-concepts { --tint: #3bc9db; }
 
 footer { padding: 20px 0 36px; border-top: 1px solid var(--hub-line); color: var(--hub-ink-3); font-size: .84rem; }
 @media (max-width: 520px) {
@@ -161,6 +164,17 @@ footer { padding: 20px 0 36px; border-top: 1px solid var(--hub-line); color: var
       <div class="chips"><span class="chip">Embedded</span><span class="chip">Compilers</span><span class="chip">AI/ML</span><span class="chip">SDE</span><span class="chip">Data</span></div>
       <div class="stat" data-private data-stat="topics" hidden></div>
       <span class="open">Open roadmaps →</span>
+    </a>
+
+    <a class="card t-concepts" href="concepts/">
+      <div class="card-top">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M10.8 7.2 6.2 16.8M13.2 7.2l4.6 9.6M7.5 19h9"/></svg></span>
+        <div><h2>Generalized Concepts</h2><div class="kind">16 moves · seen across CS</div></div>
+      </div>
+      <p>Indirection, caching, logging, batching and twelve more: each abstract idea side by side with where it shows up, the cost it creates and the fix that came next.</p>
+      <div class="chips"><span class="chip">Matrix</span><span class="chip">Designs</span><span class="chip">Spot it</span></div>
+      <div class="stat" data-stat="concepts" hidden></div>
+      <span class="open">Open concepts →</span>
     </a>
 
     <a class="card t-mcq" href="mcq/">
@@ -284,6 +298,11 @@ footer { padding: 20px 0 36px; border-top: 1px solid var(--hub-line); color: var
   try {
     var topics = size(read("topics.progress.v1"));
     if (topics) show("topics", "<strong>" + topics + "</strong> roadmap concepts ticked");
+  } catch (e) {}
+
+  try {
+    var cn = size(read("concepts.known.v1"));
+    if (cn) show("concepts", "<strong>" + cn + "</strong> of 16 concepts you can explain", cn / 16 * 100);
   } catch (e) {}
 
   try {

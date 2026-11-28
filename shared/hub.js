@@ -26,6 +26,7 @@
     { id: "guide", name: "C++ / OS", href: "guide/" },
     { id: "langs", name: "Languages", href: "langs/" },
     { id: "topics", name: "Topics", href: "topics/" },
+    { id: "concepts", name: "Concepts", href: "concepts/" },
     { id: "mcq", name: "MCQ Prep", href: "mcq/" },
     { id: "videos", name: "Videos", href: "videos/" },
     { id: "plan", name: "Plan", href: "plan/", private: true },
