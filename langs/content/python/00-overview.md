@@ -35,7 +35,7 @@ Answer each drill out loud or on paper before you open it, and treat a wrong ans
 | 2 | Ch 4–6 (memory, containers, strings) | Memory and container drills, then write the LRU cache and the interning pool |
 | 3 | Ch 7–9 (data model, attributes, classes) | Descriptor and metaclass drills, then write a validated-field descriptor |
 | 4 | Ch 10–12 (generators, GIL, imports) | Generator, asyncio and threading drills, then the rate limiter and the mini event loop |
-| 5 | Ch 13 | Two timed mock rounds, then redo every drill you missed |
+| 5 | Ch 13–14 (mock rounds, Python vs C++) | Two timed mock rounds and the Ch 14 drills, then redo every drill you missed |
 
 ## What "CPython" means here
 
