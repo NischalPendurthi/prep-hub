@@ -945,7 +945,7 @@
  },
  "python:c03-c-stable": {
   "hash": "2d5a5414e21f0d0a",
-  "out": "['BINARY_OP_ADD_INT'] ['BINARY_OP_ADD_INT']\nstable not slower: False"
+  "out": "['BINARY_OP_ADD_INT'] ['BINARY_OP_ADD_INT']\nstable not slower: True"
  },
  "python:c03-c-trace": {
   "hash": "87a4e49ea6c7251f",
@@ -1089,7 +1089,7 @@
  },
  "python:c05-badhash": {
   "hash": "6a8f940f0c68e47a",
-  "out": "GoodKey fast\nBadKey fast"
+  "out": "GoodKey fast\nBadKey slow"
  },
  "python:c05-c-lru": {
   "hash": "8cc6eeb74f6d4ecc",
@@ -1569,11 +1569,11 @@
  },
  "python:c11-c-download": {
   "hash": "bdd49befcfb70d48",
-  "out": "20 0.20s for 20 x 50 ms with 5 workers"
+  "out": "20 0.21s for 20 x 50 ms with 5 workers"
  },
  "python:c11-c-pmap": {
   "hash": "598f61da1aeee55d",
-  "out": "chunksize=1: 0.51s, correct=True\nchunksize=None: 0.01s, correct=True"
+  "out": "chunksize=1: 1.57s, correct=True\nchunksize=None: 0.04s, correct=True"
  },
  "python:c11-c-ratelimit": {
   "hash": "7240ebecd73aba59",
@@ -1581,7 +1581,7 @@
  },
  "python:c11-cpu-threads": {
   "hash": "d5e4c94202c16dcf",
-  "out": "sequential 0.24s, two threads 0.28s\nthreads gave a 1.5x speed-up: False"
+  "out": "sequential 0.90s, two threads 1.18s\nthreads gave a 1.5x speed-up: False"
  },
  "python:c11-d-bug-deadlock": {
   "hash": "fa7f4ff9c5bf059b",
@@ -1605,11 +1605,11 @@
  },
  "python:c11-hashlib": {
   "hash": "2591f755ebdf22d4",
-  "out": "sequential 0.19s, 4 threads 0.05s\nreal parallel speed-up: True"
+  "out": "sequential 0.33s, 4 threads 0.19s\nreal parallel speed-up: False"
  },
  "python:c11-processes": {
   "hash": "2b22952214a48e95",
-  "out": "True sequential 0.57s, 4 processes 0.26s"
+  "out": "True sequential 1.95s, 4 processes 0.53s"
  },
  "python:c11-race": {
   "hash": "8687fe0d2a6ac195",
